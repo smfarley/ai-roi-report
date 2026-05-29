@@ -1,0 +1,706 @@
+[
+  {
+    "style": "",
+    "text": "The researcher’s guide to AI ROI"
+  },
+  {
+    "style": "",
+    "text": "AI is already embedded in the daily work of most insights teams."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Last year, MRII found that 62% of respondents said most or some of their insights team was using AI, up from 39% in 2024. More recent reporting points to even broader adoption. Citing new Harris Poll findings, VentureBeat reported that 98% of market research professionals now use AI tools in their work, with 72% using them daily or more often. In a Rival Technologies study, 64% of researchers said the number of AI tools they use increased over the past year. "
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "The speed of adoption is striking, but the path to ROI is less straightforward. Widespread usage does not automatically create measurable value. That is why the idea of an AI maturity ladder can be useful, because it gives teams a way to think about progress over time, from early wins and efficiency gains to stronger quality, better workflow integration and broader business impact."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Pullout box:What is the AI maturity ladder?"
+  },
+  {
+    "style": "",
+    "text": "The AI maturity ladder is a way to think about progress over time rather than a fixed state of adoption."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "For insights teams, that progression often starts with micro-wins such as faster summaries, easier survey drafting or quicker internal memos. From there, teams move toward workflow efficiency, better quality and productivity, stronger interoperability across insights systems and, eventually, broader enterprise impact."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "The point is to build the habits, skills and proof points that help AI deliver value at each step, rather than a race to the top."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Here are five moves that help insights teams connect AI use to clearer priorities, better measurement and stronger returns."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Define the outcome before you choose the tool"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Teams often get pulled toward new tools because the features look impressive or the use cases sound broad. A better starting point is to define the result that matters most, whether that is time saved, lower cost, better quality or faster delivery. Once the desired outcome is clear, it becomes easier to evaluate where AI can help and how success should be measured."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Questions worth answering early:"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "What business problem are we trying to solve?"
+  },
+  {
+    "style": "",
+    "text": "Where is the biggest drag on time or cost today?"
+  },
+  {
+    "style": "",
+    "text": "What would a meaningful improvement look like?"
+  },
+  {
+    "style": "",
+    "text": "How will we know if the pilot worked?"
+  },
+  {
+    "style": "",
+    "text": "Who owns the result?"
+  },
+  {
+    "style": "",
+    "text": "This kind of discipline makes it easier to separate useful experiments from random activity."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Map AI against the jobs your team already does"
+  },
+  {
+    "style": "",
+    "text": "AI becomes far more useful when it is tied to real work, identifying where AI belongs based on “jobs to be done.” For insights teams, that might mean research design, data processing, analysis, reporting, stakeholder communication or internal planning. Looking at the work this way helps teams avoid vague AI ambitions and focus instead on the workflows that can actually benefit from support."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Useful categories to map:"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Design and setup of research"
+  },
+  {
+    "style": "",
+    "text": "Data processing and synthesis"
+  },
+  {
+    "style": "",
+    "text": "Reporting and delivery"
+  },
+  {
+    "style": "",
+    "text": "Internal communications"
+  },
+  {
+    "style": "",
+    "text": "Stakeholder engagement"
+  },
+  {
+    "style": "",
+    "text": "This is also where teams can identify which workflows offer the greatest opportunity for meaningful gains in efficiency, cost or quality."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Treat time savings as the entry point, not the end goal"
+  },
+  {
+    "style": "",
+    "text": "Time savings and cost savings are often the easiest returns to spot, which is why they show up early on the ladder. AI can be a way to remove some of the mundane, low-judgment work that slows research teams down. That can include support with report writing, summarizing long text, organizing inputs or packaging insights for different internal audiences. Saving time matters, but the larger value comes from what that time makes possible."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "When repetitive work shrinks, researchers can spend more energy on:"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Framing stronger questions"
+  },
+  {
+    "style": "",
+    "text": "Exploring more possible angles"
+  },
+  {
+    "style": "",
+    "text": "Tailoring insights for different stakeholders"
+  },
+  {
+    "style": "",
+    "text": "Building better recommendations"
+  },
+  {
+    "style": "",
+    "text": "Thinking more creatively about what the data means"
+  },
+  {
+    "style": "",
+    "text": "That shift is important because the value of an insights team still rests on thinking, judgment and influence. AI supports that work best when it creates more room for it."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Build trust into the workflow before you scale"
+  },
+  {
+    "style": "",
+    "text": "A faster workflow does not create value if the output cannot be trusted. Hallucinations, weak sourcing and polished but shallow output can undermine confidence quickly, which is why teams need review habits that hold up under real-world pressure"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Practical ways to reduce risk:"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Read the output before sharing it"
+  },
+  {
+    "style": "",
+    "text": "Ask the model to cite its sources"
+  },
+  {
+    "style": "",
+    "text": "Ask for direct quotes when summarizing reports"
+  },
+  {
+    "style": "",
+    "text": "Give it permission to say it does not know"
+  },
+  {
+    "style": "",
+    "text": "Stay close to the underlying data"
+  },
+  {
+    "style": "",
+    "text": "Keep approved materials, templates and examples in a structured knowledge base"
+  },
+  {
+    "style": "",
+    "text": "If a team wants to operationalize AI, trust has to be built into the design through review, security and responsible use."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Build capability in parallel with adoption"
+  },
+  {
+    "style": "",
+    "text": "The teams making the most progress with AI are building the skills and habits that let the tools they’re adopting produce lasting value."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "That includes prompt crafting, data literacy, AI tool proficiency, automation skills, basic API awareness and security judgment. It also requires a mindset shift toward using AI as a copilot, building skills continuously and prioritizing critical thinking so researchers can spend less time on busywork and more time on high-level strategy."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Useful ways to build momentum:"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Run pilots alongside current workflows"
+  },
+  {
+    "style": "",
+    "text": "Compare AI-supported outputs with existing approaches"
+  },
+  {
+    "style": "",
+    "text": "Create regular checkpoints to review progress"
+  },
+  {
+    "style": "",
+    "text": "Share prompts, templates and examples across the team"
+  },
+  {
+    "style": "",
+    "text": "Build internal playbooks around what works"
+  },
+  {
+    "style": "",
+    "text": "Give teams time to experiment, learn and refine"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Conclusion"
+  },
+  {
+    "style": "",
+    "text": "For insights teams, AI ROI comes from focus more than volume. The strongest results tend to come from clear use cases, practical measurement and a willingness to build on what works."
+  },
+  {
+    "style": "",
+    "text": "Download the AI ROI checklist to help your team evaluate use cases, define measurable outcomes and decide what to test, adopt or scale next."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "– END HERE – "
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Maybe we can make this into some kind of PDF download? "
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "AI ROI Worksheet for Insights Teams"
+  },
+  {
+    "style": "",
+    "text": "Use this worksheet to evaluate an AI use case before you test, adopt or scale it."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "1. What workflow are we trying to improve?"
+  },
+  {
+    "style": "",
+    "text": "What specific task or workflow is this for?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "2. Why does this matter?"
+  },
+  {
+    "style": "",
+    "text": "What problem are we trying to solve?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "3. What is the goal?"
+  },
+  {
+    "style": "",
+    "text": "Check all that apply."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Save time"
+  },
+  {
+    "style": "",
+    "text": "Reduce cost"
+  },
+  {
+    "style": "",
+    "text": "Improve quality"
+  },
+  {
+    "style": "",
+    "text": "Speed up delivery"
+  },
+  {
+    "style": "",
+    "text": "Support better stakeholder communication"
+  },
+  {
+    "style": "",
+    "text": "Other: ______________________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "4. What does the current process look like?"
+  },
+  {
+    "style": "",
+    "text": "How is this work done today?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "5. What is the baseline?"
+  },
+  {
+    "style": "",
+    "text": "How long does this task take today?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Who is involved?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "What is the current cost in time or effort?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "6. What kind of AI opportunity is this?"
+  },
+  {
+    "style": "",
+    "text": "Choose one."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Try"
+  },
+  {
+    "style": "",
+    "text": "A low-risk experiment"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Pilot"
+  },
+  {
+    "style": "",
+    "text": "A live test in a real workflow"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Adopt"
+  },
+  {
+    "style": "",
+    "text": "A use case ready for broader rollout"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "7. What inputs will the AI need?"
+  },
+  {
+    "style": "",
+    "text": "What data, reports, templates, examples or context should be provided?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "8. What could go wrong?"
+  },
+  {
+    "style": "",
+    "text": "What are the risks to quality, trust, privacy or accuracy?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "9. Who will review the output?"
+  },
+  {
+    "style": "",
+    "text": "Who is responsible for checking the work before it is shared?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "10. How will we measure success?"
+  },
+  {
+    "style": "",
+    "text": "What should improve if this works?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Time saved"
+  },
+  {
+    "style": "",
+    "text": "Cost saved"
+  },
+  {
+    "style": "",
+    "text": "Better quality"
+  },
+  {
+    "style": "",
+    "text": "Better consistency"
+  },
+  {
+    "style": "",
+    "text": "Faster turnaround"
+  },
+  {
+    "style": "",
+    "text": "Better stakeholder usefulness"
+  },
+  {
+    "style": "",
+    "text": "Other: ______________________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "11. What happened after the test?"
+  },
+  {
+    "style": "",
+    "text": "What changed?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Time: __________________________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Cost: __________________________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Quality: ________________________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Stakeholder value: ______________________"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "12. What should we do next?"
+  },
+  {
+    "style": "",
+    "text": "Choose one."
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Stop"
+  },
+  {
+    "style": "",
+    "text": "Refine"
+  },
+  {
+    "style": "",
+    "text": "Scale"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Why?"
+  },
+  {
+    "style": "",
+    "text": ""
+  },
+  {
+    "style": "",
+    "text": "Notes"
+  },
+  {
+    "style": "",
+    "text": ""
+  }
+]

@@ -1,0 +1,353 @@
+/* ============================================================
+   RIVAL TECH — Colors & Type
+   ------------------------------------------------------------
+   Source of truth: uploads/Rival Technologies_Color Palette.pdf
+   Brand: Rival Technologies, a Rival Group company.
+   Mandarin Red (#EB4D27) is THE brand color.
+   ============================================================ */
+
+/* ---------- Fonts ----------------------------------------------------------
+   Rival's production typography:
+     • Ringside Regular SSm (Hoefler & Co.) — primary brand typeface.
+       A humanist sans designed for clarity at any size. 5 weights, all
+       with italics: Light, Book, Medium, Bold, Black.
+     • Tahoma — secondary / system fallback, used inside the chat
+       experience for participant-facing copy (mimics SMS/native UI).
+     • JetBrains Mono — kept for code / data specimens (CDN).
+--------------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@font-face { font-family: 'Ringside'; font-weight: 300; font-style: normal;  src: url('fonts/RingsideRegularSSm-Light.otf')        format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 300; font-style: italic;  src: url('fonts/RingsideRegularSSm-LightItalic.otf')  format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 400; font-style: normal;  src: url('fonts/RingsideRegularSSm-Book.otf')         format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 400; font-style: italic;  src: url('fonts/RingsideRegularSSm-BookItalic.otf')   format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 500; font-style: normal;  src: url('fonts/RingsideRegularSSm-Medium.otf')       format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 500; font-style: italic;  src: url('fonts/RingsideRegularSSm-MediumItalic.otf') format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 700; font-style: normal;  src: url('fonts/RingsideRegularSSm-Bold.otf')         format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 700; font-style: italic;  src: url('fonts/RingsideRegularSSm-BoldItalic.otf')   format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 900; font-style: normal;  src: url('fonts/RingsideRegularSSm-Black.otf')        format('opentype'); font-display: swap; }
+@font-face { font-family: 'Ringside'; font-weight: 900; font-style: italic;  src: url('fonts/RingsideRegularSSm-BlackItalic.otf')  format('opentype'); font-display: swap; }
+
+@font-face { font-family: 'Tahoma Brand'; font-weight: 400; font-style: normal; src: url('fonts/tahoma.ttf') format('truetype'); font-display: swap; }
+
+:root {
+  /* ============= PRIMARY ============= */
+  --rival-red:        #EB4D27;   /* Mandarin Red — THE brand color */
+  --rival-navy:       #1D2438;   /* Deep ink navy */
+  --rival-white:      #FFFFFF;
+
+  /* ============= NEUTRALS / GRAYS ============= */
+  --rival-paper:      #F4F4F4;   /* Section bg / soft surface */
+  --rival-ink-900:    #1D2438;
+  --rival-ink-700:    #35363D;
+  --rival-ink-500:    #383838;
+  --rival-ink-300:    #959493;
+  --rival-ink-100:    #E5E5E5;
+
+  /* ============= SECONDARY ACCENTS (use sparingly — slides/UI only) ============= */
+  --rival-green:        #00EC8C;
+  --rival-green-soft:   #75F0C1;
+  --rival-blue:         #2A69D0;
+  --rival-blue-soft:    #90B0E4;
+  --rival-charcoal:     #383838;
+  --rival-charcoal-soft:#959493;
+  --rival-yellow:       #FFD217;
+  --rival-yellow-soft:  #F9E479;
+  --rival-coral:        #EE3D44;
+  --rival-coral-soft:   #F68CA9;
+  --rival-sky:          #00B5E3;   /* Reach3 brand color, used in gradients */
+  --rival-tangerine:    #E19652;   /* Angus Reid brand color, used in gradients */
+  --rival-red-bright:   #EF4547;
+
+  /* ============= TINTED BACKGROUNDS (gradient palette) ============= */
+  --rival-bg-blush:     #FBDCD4;
+  --rival-bg-blush-deep:#FDEDE9;
+  --rival-bg-blush-pop: #F5AC9B;
+  --rival-bg-mint:      #E6F7FA;
+  --rival-bg-sky:       #CCEFF5;
+  --rival-bg-blush-2:   #FBDBD4;
+
+  /* ============= SIGNATURE GRADIENTS ============= */
+  /* "Soft gradients" — these are Rival's core neutrals + accent washes.
+     Used in place of flat grays/colors to add depth and visual flow. */
+  --rival-grad-blush-paper:  linear-gradient(90deg, #FBDCD4 0%, #F4F4F4 100%);
+  --rival-grad-red-pop:      linear-gradient(90deg, #EB4D27 0%, #F5AC9B 100%);
+  --rival-grad-red-coral:    linear-gradient(90deg, #EB4D27 0%, #EF4547 100%);
+  --rival-grad-mint-blush:   linear-gradient(90deg, #E6F7FA 0%, #FDEDE9 100%);
+  --rival-grad-sky-blush:    linear-gradient(90deg, #CCEFF5 0%, #FBDBD4 100%);
+  --rival-grad-ink:          linear-gradient(90deg, #1D2438 0%, #35363D 100%);
+  /* Rival-only — atmospheric blush-to-red (hero / title slides) */
+  --rival-grad-warm:   linear-gradient(135deg, #FDEDE9 0%, #FBDCD4 35%, #F5AC9B 70%, #EB4D27 100%);
+  /* Reach3 + Rival — only when referring to both brands together */
+  --rival-grad-duo:    linear-gradient(90deg, #00B5E3 0%, #EB4D27 100%);
+  /* Reach3 + Rival + Angus Reid — only when referring to all three */
+  --rival-grad-trio:   linear-gradient(90deg, #1D2438 0%, #E19652 35%, #00B5E3 70%, #EB4D27 100%);
+  /* Cool airy backdrop */
+  --rival-grad-cool:   linear-gradient(135deg, #E6F7FA 0%, #CCEFF5 100%);
+
+  /* ============= SEMANTIC: SURFACES ============= */
+  --bg:                #FFFFFF;
+  --bg-soft:           #F4F4F4;
+  --bg-tinted:         #FDEDE9;
+  --bg-ink:            #1D2438;
+  --surface:           #FFFFFF;
+  --surface-raised:    #FFFFFF;
+  --surface-sunken:    #F4F4F4;
+
+  /* ============= SEMANTIC: TEXT ============= */
+  --fg:                #1D2438;
+  --fg-muted:          #35363D;
+  --fg-subtle:         #6B6C73;
+  --fg-faint:          #959493;
+  --fg-on-dark:        #FFFFFF;
+  --fg-on-red:         #FFFFFF;
+  --fg-link:           #EB4D27;
+
+  /* ============= SEMANTIC: BORDERS ============= */
+  --border:            #E8E8EA;
+  --border-strong:     #1D2438;
+  --border-focus:      #EB4D27;
+
+  /* ============= SEMANTIC: STATUS ============= */
+  --success:           #00EC8C;
+  --info:              #2A69D0;
+  --warning:           #FFD217;
+  --danger:            #EE3D44;
+
+  /* ============= TYPE FAMILIES ============= */
+  /* Ringside is the brand face for everything — display & body. */
+  --font-display:      'Ringside', 'Helvetica Neue', Arial, sans-serif;
+  --font-display-condensed: 'Ringside', 'Helvetica Neue Condensed', Arial Narrow, sans-serif;
+  --font-body:         'Ringside', 'Helvetica Neue', Arial, sans-serif;
+  /* Tahoma is the secondary / participant-facing face — keeps the chat surface
+     feeling like a native SMS conversation. */
+  --font-chat:         'Tahoma Brand', Tahoma, Geneva, Verdana, sans-serif;
+  --font-mono:         'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ============= TYPE SCALE ============= */
+  --text-xs:    0.75rem;   /* 12 */
+  --text-sm:    0.875rem;  /* 14 */
+  --text-base:  1rem;      /* 16 */
+  --text-md:    1.125rem;  /* 18 */
+  --text-lg:    1.25rem;   /* 20 */
+  --text-xl:    1.5rem;    /* 24 */
+  --text-2xl:   2rem;      /* 32 */
+  --text-3xl:   2.625rem;  /* 42 */
+  --text-4xl:   3.5rem;    /* 56 */
+  --text-5xl:   4.5rem;    /* 72 */
+  --text-6xl:   6rem;      /* 96 */
+
+  /* ============= WEIGHTS ============= */
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-semi:    600;
+  --weight-bold:    700;
+  --weight-black:   900;
+
+  /* ============= LINE HEIGHTS ============= */
+  --lh-tight:   1.02;
+  --lh-snug:    1.15;
+  --lh-normal:  1.45;
+  --lh-loose:   1.65;
+
+  /* ============= TRACKING ============= */
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.015em;
+  --tracking-normal:   0em;
+  --tracking-wide:     0.04em;
+  --tracking-wider:    0.12em;   /* eyebrows / labels — always uppercase */
+
+  /* ============= RADII ============= */
+  --radius-xs:   4px;
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   18px;     /* Rival's signature card radius */
+  --radius-xl:   28px;
+  --radius-2xl:  40px;
+  --radius-pill: 999px;
+  --radius-bubble: 18px 18px 18px 4px;   /* chat bubble — incoming */
+  --radius-bubble-self: 18px 18px 4px 18px; /* chat bubble — outgoing */
+
+  /* ============= SPACING (8px base) ============= */
+  --space-1:   4px;
+  --space-2:   8px;
+  --space-3:   12px;
+  --space-4:   16px;
+  --space-5:   20px;
+  --space-6:   24px;
+  --space-8:   32px;
+  --space-10:  40px;
+  --space-12:  48px;
+  --space-16:  64px;
+  --space-20:  80px;
+  --space-24:  96px;
+  --space-32:  128px;
+
+  /* ============= ELEVATION ============= */
+  --shadow-xs:  0 1px 2px rgba(29, 36, 56, 0.05);
+  --shadow-sm:  0 2px 6px rgba(29, 36, 56, 0.06), 0 1px 2px rgba(29, 36, 56, 0.04);
+  --shadow-md:  0 8px 24px rgba(29, 36, 56, 0.08), 0 2px 6px rgba(29, 36, 56, 0.04);
+  --shadow-lg:  0 18px 48px rgba(29, 36, 56, 0.12), 0 4px 12px rgba(29, 36, 56, 0.06);
+  --shadow-pop: 0 22px 60px rgba(235, 77, 39, 0.22), 0 6px 16px rgba(235, 77, 39, 0.18);
+  --shadow-ring-focus: 0 0 0 3px rgba(235, 77, 39, 0.28);
+
+  /* ============= MOTION ============= */
+  --ease-out:   cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in:    cubic-bezier(0.4, 0, 1, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:   140ms;
+  --dur-base:   220ms;
+  --dur-slow:   400ms;
+}
+
+/* =============================================================
+   BASE / RESET-LITE
+   ============================================================= */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; }
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: var(--lh-normal);
+  color: var(--fg);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01", "cv11";
+}
+
+/* =============================================================
+   SEMANTIC TYPE STYLES
+   ============================================================= */
+
+/* DISPLAY — used for hero / oversize moments only */
+.display, h1.display {
+  font-family: var(--font-display);
+  font-weight: var(--weight-black);
+  font-size: clamp(3rem, 7vw, var(--text-6xl));
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tighter);
+  color: var(--fg);
+  text-wrap: balance;
+}
+
+/* H1 — page headlines */
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-black);
+  font-size: clamp(2.25rem, 5vw, var(--text-4xl));
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 var(--space-4);
+  text-wrap: balance;
+}
+
+/* H2 — section headers */
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: clamp(1.75rem, 3.6vw, var(--text-3xl));
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 var(--space-3);
+  text-wrap: balance;
+}
+
+/* H3 — sub-section */
+h3, .h3 {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0 0 var(--space-2);
+}
+
+/* H4 — utility heading */
+h4, .h4 {
+  font-family: var(--font-body);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-md);
+  line-height: var(--lh-snug);
+  margin: 0 0 var(--space-2);
+}
+
+/* Eyebrow / kicker — uppercase tracked label */
+.eyebrow {
+  font-family: var(--font-display-condensed);
+  font-weight: var(--weight-bold);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wider);
+  text-transform: uppercase;
+  color: var(--rival-red);
+}
+
+/* Body */
+p, .body {
+  font-family: var(--font-body);
+  font-weight: var(--weight-regular);
+  font-size: var(--text-base);
+  line-height: var(--lh-normal);
+  color: var(--fg);
+  margin: 0 0 var(--space-3);
+  text-wrap: pretty;
+}
+.body-lg {
+  font-size: var(--text-md);
+  line-height: var(--lh-normal);
+}
+.body-sm {
+  font-size: var(--text-sm);
+  line-height: var(--lh-normal);
+}
+
+/* Lead / intro paragraph */
+.lead {
+  font-family: var(--font-body);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-regular);
+  line-height: var(--lh-normal);
+  color: var(--fg-muted);
+}
+
+/* Quote */
+blockquote, .quote {
+  font-family: var(--font-display);
+  font-weight: var(--weight-medium);
+  font-size: var(--text-2xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tracking-tight);
+  margin: 0;
+  color: var(--fg);
+}
+
+/* Small caps / label */
+.label {
+  font-family: var(--font-body);
+  font-weight: var(--weight-semi);
+  font-size: var(--text-xs);
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  color: var(--fg-muted);
+}
+
+/* Code */
+code, .mono {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  background: var(--bg-soft);
+  padding: 0.1em 0.4em;
+  border-radius: var(--radius-xs);
+  color: var(--fg);
+}
+
+a {
+  color: var(--fg-link);
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color var(--dur-fast) var(--ease-out);
+}
+a:hover { text-decoration: underline; }
+
+/* Selection */
+::selection { background: var(--rival-red); color: var(--rival-white); }
